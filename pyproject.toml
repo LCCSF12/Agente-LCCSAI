@@ -1,0 +1,37 @@
+
+[project]
+name = "LCCSAI"
+version = "0.1.0"
+description = "Assistente de suporte com IA, RAG e agentes"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "black>=26.10.1",
+    "isort>=9.0.2",
+    "langchain>=1.0.0",
+    "langchain-community>=0.4.2",
+    "langchain-ollama>=1.2.0",
+    "langchain-text-splitters>=1.2.0",
+    "langchain-chroma>=1.0.0",
+    "langchain-huggingface>=1.0.0",
+    "sentence-transformers",
+    "langgraph",
+    "fastapi",
+    "uvicorn[standard]",
+    "python-dotenv",
+    "mcp[cli]",
+    "langchain-mcp-adapters",
+    "streamlit>=1.67.0",
+]
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-root = "app"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]

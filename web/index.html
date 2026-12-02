@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b12">
+  <title>LCCSAI — Assistente Inteligente</title>
+  <link rel="icon" href="favicon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#" aria-label="LCCSAI início">
+        <img src="logo.png" alt="LCCSAI" class="brand-logo" onerror="this.style.display='none'">
+        <span class="brand-fallback">LCCSAI</span>
+      </a>
+      <button id="newChat" class="new-chat"><span>＋</span> Nova conversa</button>
+      <div class="side-label">ESPAÇO DE TRABALHO</div>
+      <button class="nav-item active"><span class="nav-icon">◈</span> Assistente</button>
+      <button class="nav-item" id="knowledgeNav"><span class="nav-icon">▤</span> Base de conhecimento</button>
+      <div class="sidebar-bottom">
+        <div class="user-row"><div class="avatar">AI</div><div><strong>LCCSAI</strong><small>Assistente inteligente</small></div><span class="more">•••</span></div>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <div class="mobile-brand"><img src="logo.png" alt="LCCSAI" onerror="this.style.display='none'"><span>LCCSAI</span></div>
+        <div class="crumb"><span>Workspace</span><b>/</b><strong>Assistente</strong></div>
+      </header>
+
+      <section class="chat-layout">
+        <div class="welcome" id="welcome">
+          <div class="orb"><span>✳</span></div>
+          <div class="eyebrow"><span class="pulse"></span> INTELIGÊNCIA ARTIFICIAL · LCCSAI</div>
+          <h1>Ideias melhores.<br><em>Respostas inteligentes.</em></h1>
+          <p>Converse com seu agente, explore informações e transforme perguntas em próximos passos.</p>
+          <div class="suggestions">
+            <button class="suggestion" data-prompt="Explique como você pode me ajudar."><span>✦</span><b>Conheça o agente</b><small>Veja como posso ajudar</small><i>↗</i></button>
+            <button class="suggestion" data-prompt="Resuma os principais pontos da base de conhecimento disponível."><span>▤</span><b>Consultar conhecimento</b><small>Encontre informações úteis</small><i>↗</i></button>
+            <button class="suggestion" data-prompt="Me ajude a estruturar uma solução para um problema."><span>⌘</span><b>Resolver um problema</b><small>Organize ideias e ações</small><i>↗</i></button>
+          </div>
+        </div>
+        <div id="messages" class="messages" aria-live="polite"></div>
+        <div class="composer-wrap">
+          <form id="chatForm" class="composer">
+            <textarea id="messageInput" rows="1" placeholder="Pergunte qualquer coisa ao LCCSAI..." aria-label="Digite sua mensagem"></textarea>
+            <div class="composer-footer"><span class="hint">Enter para enviar · Shift + Enter para nova linha</span><button id="sendButton" type="submit" aria-label="Enviar mensagem"><span>Enviar</span><b>↑</b></button></div>
+          </form>
+          <div class="disclaimer">O LCCSAI pode cometer erros. Confira informações importantes.</div>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
